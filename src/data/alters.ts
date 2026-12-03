@@ -17,7 +17,7 @@ export namespace Alters {
     {id: "topaz", name: "Topaz", backgroundColor: "#0A76B4"},
     {id: "sapphire", name: "Sapphire", backgroundColor: "#0F20BB"},
     {id: "haley", name: "Haley", backgroundColor: "#ce4b00"},
-    {id: "aiden", name: "Aiden", backgroundColor: "#009900"},
+    {id: "audrey", name: "Audrey", backgroundColor: "#b62088"},
     {id: "stella", name: "Stella", backgroundColor: "#F45DE8"},
     {id: "constellation", name: "Constellation", backgroundColor: "#49009C"},
     {id: "ivy", name: "Ivy", backgroundColor: "#01A00A"},
